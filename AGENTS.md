@@ -4,9 +4,9 @@ This repository supports i5k-affiliated training in insect and other arthropod g
 
 ## Where to work
 
-- Keep repository governance and contribution guidance here. Method content belongs in the separate GitHub Wiki checkout.
-- Use one directory per method in the wiki. Each directory has a `SKILL.md` entry point and a uniquely named Markdown guide. Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the content and review expectations.
-- If a task involves both checkouts, confirm which repository and revision each change belongs to before editing or publishing.
+- Keep repository governance at the root and author documentation and skills in `wiki/`. The GitHub Wiki is a publication target for that directory.
+- Use broad topic directories and specific method subdirectories. Each has a `SKILL.md` and a uniquely named Markdown guide. Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [wiki editing guidance](wiki/AGENTS.md).
+- Keep the two tiers in `wiki/Home.md` and `wiki/_Sidebar.md` aligned. Publish changes through the main repository so the workflow can attribute them to a source commit.
 
 ## Editing methods
 
