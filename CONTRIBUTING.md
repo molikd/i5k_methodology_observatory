@@ -35,6 +35,8 @@ For a **method tutorial**, include:
 
 For each **skill**, use YAML frontmatter with a `name` identical to the directory name, a specific `description` stating when to use the skill, and `license: MPL-2.0` for original Observatory skills. In the body, give enough context to recognize the task and its limits, link to the adjacent guide, and state what to return to the user. Keep the detailed procedure in the guide. Give topic skills relative links to their method `SKILL.md` files.
 
+End each wiki guide, other wiki page, and `SKILL.md` with a **Citations** block. Cite the page or skill itself first. Use the published wiki URL for a page, or the exact source file URL for a skill. For a skill, include the companion guide. Credit the papers, specifications, software releases, documentation, or internal guidance used to create the content. Use persistent identifiers and version-specific links where available. The sidebar keeps its source citations in a collapsible block below the menu.
+
 ## Update both menus
 
 - Add or rename the method in its topic guide and topic skill.
