@@ -1,6 +1,6 @@
 # Repository instructions
 
-This repository supports i5k-affiliated training in insect and other arthropod genomics. Keep guidance useful to researchers and learners and precise enough for an assistant to apply with the user's authorization.
+This repository supports i5k-affiliated training in arthropod genomics. Keep guidance useful to researchers and learners and precise enough for an assistant to apply with the user's authorization.
 
 ## Where to work
 

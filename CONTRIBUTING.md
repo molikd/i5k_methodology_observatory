@@ -1,6 +1,6 @@
 # Contributing
 
-The i5k Methodology Observatory teaches reproducible methods for insect and other arthropod genomics. We welcome new tutorials, corrections, tested examples, source updates, and reports of steps that are difficult to reproduce.
+The i5k Methodology Observatory teaches reproducible methods for arthropod genomics. We welcome new tutorials, corrections, tested examples, source updates, and reports of steps that are difficult to reproduce.
 
 ## Propose a change
 
